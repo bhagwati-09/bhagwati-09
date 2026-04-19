@@ -1,6 +1,6 @@
 # Bhagwatiben Dayal
 
-**M.Sc. Chemical and Energy Engineering Â· Otto-von-Guericke-UniversitĂ¤t Magdeburg**
+**M.Sc. Chemical and Energy Engineering · Otto-von-Guericke-UniversitĂ¤t Magdeburg**
 
 I work at the intersection of process engineering and machine learning, applying data-driven methods to real industrial challenges in chemical processes, energy systems, and sustainability.
 
@@ -25,12 +25,12 @@ Predicts aqueous solubility of 1,144 chemical compounds using molecular descript
 
 ## Skills
 
-| Domain | Tools & Methods |
-| Machine Learning | scikit-learn · TensorFlow · XGBoost · SHAP |
-| Cheminformatics | RDKit · molecular descriptors |
-| Process Engineering | DWSIM · OpenLCA · Ecoinvent |
-| Sustainability | Life Cycle Assessment (ISO 14040/44) · PEM electrolysis |
-| Programming | Python · Pandas · NumPy · Matplotlib |
+| Domain | Tools & Methods 
+| Machine Learning - scikit-learn · TensorFlow · XGBoost · SHAP 
+| Cheminformatics - RDKit · molecular descriptors 
+| Process Engineering - DWSIM · OpenLCA · Ecoinvent 
+| Sustainability - Life Cycle Assessment (ISO 14040/44) · PEM electrolysis 
+| Programming - Python · Pandas · NumPy · Matplotlib 
 
 
 ## Academic Background
@@ -51,6 +51,6 @@ Prior industry experience: **Bodal Chemicals Ltd.** (quality control) · **India
 [![Email](https://img.shields.io/badge/Email-contact-grey?style=flat&logo=gmail)](mailto: bhagwatidayal2023@gmail.com)
 
 
-*Open to internship opportunities in chemical engineering, energy systems, sustainability analytics, and ML applications in the process industry â€” based in Magdeburg, Germany.*
+*Open to internship opportunities in chemical engineering, energy systems, sustainability analytics, and ML applications in the process industry, based in Magdeburg, Germany.*
 
 
